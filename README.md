@@ -115,6 +115,34 @@ pip install -r requirements.txt
 python download_nltk.py
 ```
 
+### 5. Run the project
+
+```bash
+python main.py
+```
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Download required NLTK resources
+
+```bash
+python download_nltk.py
+```
+
 ### 5. Add the required datasets
 
 Place `
+
+## 📈 Model Evaluation
+
+### 1. Model Accuracy Comparison
+![Model Accuracy](model_accuracy.png)
+
+### 2. Confusion Matrix
+![Confusion Matrix](confusion_matrix.png)
+
+### 3. Dataset Distribution
+![Dataset Distribution](dataset_distribution.png)
